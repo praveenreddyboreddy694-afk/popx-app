@@ -1,0 +1,97 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:sans-serif;
+}
+
+body{
+  background:#f4f4f4;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+}
+
+.phone{
+  width:375px;
+  height:812px;
+  background:white;
+  border:1px solid #ddd;
+  position:relative;
+}
+
+.bottom{
+  position:absolute;
+  bottom:40px;
+  width:100%;
+  padding:20px;
+}
+
+.content{
+  padding:30px 20px;
+}
+
+input{
+  width:100%;
+  padding:12px;
+  margin-top:15px;
+  border:1px solid #ddd;
+  border-radius:6px;
+}
+
+.primary{
+  width:100%;
+  border:none;
+  background:#6C25FF;
+  color:white;
+  padding:14px;
+  margin-top:20px;
+  border-radius:6px;
+}
+
+.secondary{
+  width:100%;
+  border:none;
+  background:#ceb5ff;
+  padding:14px;
+  margin-top:10px;
+  border-radius:6px;
+}
+
+.login-btn{
+  width:100%;
+  padding:14px;
+  border:none;
+  background:#ccc;
+  margin-top:15px;
+  border-radius:6px;
+}
+
+.radio{
+  margin-top:20px;
+}
+
+.create{
+  position:absolute;
+  bottom:20px;
+  left:20px;
+  right:20px;
+}
+
+.profile{
+  padding:20px;
+}
+
+.user{
+  display:flex;
+  gap:15px;
+  margin-top:20px;
+  margin-bottom:20px;
+}
+
+.user img{
+  width:70px;
+  height:70px;
+  border-radius:50%;
+}
